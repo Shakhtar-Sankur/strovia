@@ -131,6 +131,9 @@ ul.ticks li::before{content:"";position:absolute;left:0;top:18px;width:14px;heig
 .news time{font-size:14px;color:var(--muted)}
 .news h3{margin:6px 0}
 .news p{margin:0;color:var(--muted)}
+.news .more{display:inline-block;margin-top:10px;font-weight:600;color:var(--steel)}
+.dark .news .more{color:var(--amber)}
+.news a:hover h3{color:var(--steel)}
 
 /* cta band */
 .ctaband{background:linear-gradient(120deg,var(--steel),var(--navy));color:#fff}
