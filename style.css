@@ -118,7 +118,7 @@ ul.ticks li::before{content:"";position:absolute;left:0;top:18px;width:14px;heig
 .steps div::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;border-radius:50%;background:var(--amber)}
 .steps b{display:block;font-family:"Inter Tight",sans-serif;font-size:22px;margin-bottom:6px}
 .steps p{margin:0;color:var(--muted);font-size:15px}
-@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}.steps div{padding:18px 0 18px 26px;border-top:0;border-left:3px solid var(--line)}.steps div::before{left:-9px;top:22px}}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)!important}.steps div{padding:18px 0 18px 26px;border-top:0;border-left:3px solid var(--line)}.steps div::before{left:-9px;top:22px}}
 
 /* filters */
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
