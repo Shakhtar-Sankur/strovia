@@ -191,3 +191,15 @@ footer img{height:42px;margin-bottom:14px}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.scrollcue::after{animation:none}.vtile video{transition:none}}
 @media print{.rv{opacity:1;transform:none}}
 .top nav[aria-label="Main"]{margin-left:auto}.top .cta{flex:none}
+/* animations (all off under prefers-reduced-motion) */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--amber);transform-origin:0 50%;transform:scaleX(0);z-index:200;pointer-events:none}
+h1 .w{display:inline-block;opacity:0;transform:translateY(.35em);animation:wordin .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*70ms + 120ms)}
+@keyframes wordin{to{opacity:1;transform:none}}
+.split>div:has(>img){overflow:hidden;border-radius:16px}
+.split>div>img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.split>div:hover>img{transform:scale(1.035)}
+.split>div>img.kb{animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.06) translate(-1.2%,-1%)}}
+.card .pic{overflow:hidden}.card .pic img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}.card:hover .pic img{transform:scale(1.05)}
+.tile svg,.tile img{transition:transform .5s}.tile:hover svg{transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){h1 .w{opacity:1;transform:none;animation:none}.progress{display:none}.split>div>img.kb{animation:none}.split>div:hover>img,.card:hover .pic img{transform:none}}
