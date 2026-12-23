@@ -184,3 +184,4 @@ footer img{height:42px;margin-bottom:14px}
 .top{background:color-mix(in srgb,var(--navy2) 70%,transparent)!important;backdrop-filter:saturate(160%) blur(16px)!important}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.scrollcue::after{animation:none}.vtile video{transition:none}}
 @media print{.rv{opacity:1;transform:none}}
+.top nav[aria-label="Main"]{margin-left:auto}.top .cta{flex:none}
