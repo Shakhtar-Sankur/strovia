@@ -119,3 +119,7 @@ body:has(.xhero) .top.solid{background:color-mix(in srgb,var(--navy2) 88%,transp
 /* section labels on tinted panels stay readable in dark mode */
 .tint .kick{color:light-dark(var(--steel),#8cc0ea)}
 .xreel .head2 .kick{color:light-dark(var(--steel),#8cc0ea)}
+
+/* one-line price note under a call to action */
+.ctaband h2 .ctanote{display:block;color:#fff;margin-top:14px;font-family:Inter,system-ui,sans-serif;font-size:clamp(17px,1.5vw,20px);font-weight:400;letter-spacing:0;line-height:1.45}
+.ctaband h2 .ctanote b{font-weight:700}
