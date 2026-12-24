@@ -25,3 +25,9 @@ Stock clips from Mixkit (Mixkit Free License), re-encoded and shortened for the 
 | v/s-group.mp4 | The group | https://mixkit.co/free-stock-video/aerial-view-of-the-glass-corporate-buildings-of-a-big-49845/ |
 | v/s-sustainability.mp4 | Sustainability | https://mixkit.co/free-stock-video/workers-installing-a-solar-panel-outdoors-23491/ |
 | v/s-careers.mp4 | Join us | https://mixkit.co/free-stock-video/two-workers-with-blueprint-in-construction-site-23170/ |
+| v/h-hero.mp4 | Home (hero) | https://mixkit.co/free-stock-video/buildings-under-construction-aerial-view-4010/ |
+| v/h-invest.mp4 | Home (Investment tile) | https://mixkit.co/free-stock-video/plane-flying-over-a-city-at-night-3361/ |
+| v/h-close.mp4 | Home (closing) | https://mixkit.co/free-stock-video/huge-city-with-a-river-in-an-aerial-view-at-49871/ |
+| v/p-projects.mp4 | Projects | https://mixkit.co/free-stock-video/tour-high-above-a-city-at-dusk-41375/ |
+| v/p-news.mp4 | News | https://mixkit.co/free-stock-video/skyscraper-in-the-city-seen-when-walking-the-street-40701/ |
+| v/p-contact.mp4 | Contact | https://mixkit.co/free-stock-video/big-city-at-night-from-an-aerial-shot-49878/ |
