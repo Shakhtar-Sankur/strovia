@@ -40,7 +40,8 @@ body:has(.xhero) .top.solid{background:color-mix(in srgb,var(--navy2) 88%,transp
 /* measured from space: pinned story */
 .xspace{background:#08182a;color:#fff}
 .xspace .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:start}
-.xspace .steps2>div{min-height:72vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .4s}
+.xspace .steps2>div{min-height:58vh;display:flex;flex-direction:column;justify-content:center;opacity:.55;transition:opacity .4s}
+.xspace .steps2>div:first-child{min-height:44vh;justify-content:flex-start;padding-top:2vh}
 .xspace .steps2>div.on{opacity:1}
 .xspace .steps2 h3{font-size:clamp(28px,3vw,46px);line-height:1.05;margin:0 0 14px}
 .xspace .steps2 p{color:#b9c8d6;font-size:18px;max-width:30em}
@@ -72,8 +73,8 @@ body:has(.xhero) .top.solid{background:color-mix(in srgb,var(--navy2) 88%,transp
 .xreel{background:var(--bg);color:var(--ink);overflow:hidden}
 .xreel .track{display:flex;gap:28px;width:max-content;padding:0 max(5vw,16px)}
 .xreel .panel{position:relative;width:min(78vw,1040px);height:min(72vh,620px);border-radius:6px;overflow:hidden;flex:none;background:#0a1d31;color:#fff}
-.xreel .panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.xreel .panel:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a1d31f2 0%,#0a1d31b3 38%,#0a1d3100 70%)}
+.xreel .panel img{position:absolute;top:0;right:0;bottom:0;left:auto;width:62%;height:100%;object-fit:cover;object-position:center}
+.xreel .panel:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a1d31 0%,#0a1d31 38%,#0a1d31cc 44%,#0a1d3100 62%)}
 .xreel .panel .t{position:absolute;z-index:2;left:clamp(22px,4vw,56px);top:50%;transform:translateY(-50%);max-width:min(30em,46%)}
 .xreel .panel .t span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);font-weight:700}
 .xreel .panel h3{font-size:clamp(30px,3.6vw,58px);line-height:1;margin:10px 0 14px}
@@ -105,10 +106,12 @@ body:has(.xhero) .top.solid{background:color-mix(in srgb,var(--navy2) 88%,transp
  .xspace .grid{grid-template-columns:minmax(0,1fr)}
  .xspace .stage{position:relative;top:0;order:-1}
  .xspace .steps2>div{min-height:0;padding:26px 0;opacity:1}
+ .xspace .steps2>div:first-child{min-height:0;padding-top:26px}
  .xtiles{grid-template-columns:repeat(2,minmax(0,1fr))}
  .xtile{height:340px}.xtile .t p{max-height:none;opacity:1}
  .xreel .track{flex-direction:column;width:auto}
  .xreel .panel{width:100%;height:440px}
+ .xreel .panel img{left:0;width:100%}
  .xreel .panel .t{max-width:none;right:22px;top:auto;bottom:24px;transform:none}
  .xreel .panel:after{background:linear-gradient(180deg,#0a1d3100 20%,#0a1d31f0 75%)}
  .xroad .yrs{grid-template-columns:repeat(2,minmax(0,1fr))}
